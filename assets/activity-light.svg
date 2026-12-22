@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 155" width="1200" height="155" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub activity</title>
+  <desc id="desc">Open GitHub for the actual contribution history. The custom graph will be generated after the workflow is run.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="153" rx="22" fill="#FFFFFF" stroke="#DCE2EA" stroke-width="2"/>
+  
+ <rect x="47" y="36" width="32" height="3" rx="1.5" fill="#2459CF"/>
+ <text x="47" y="84" font-size="31" font-weight="700" fill="#101828">GitHub activity</text>
+ <text x="47" y="122" font-size="19" fill="#475569">View the live contribution history on GitHub.</text>
+ <path d="M1102 66H1148M1129 47L1148 66L1129 85" stroke="#2459CF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ 
+</svg>

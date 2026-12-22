@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1116" width="600" height="1116" role="img" aria-labelledby="title desc">
+<title id="title">Technical toolkit</title>
+<desc id="desc">Backend &amp; data: Node.js, Express, Laravel, PostgreSQL, MySQL, SQLite; Languages: Rust, TypeScript, JavaScript, Python, C++, PHP; Infrastructure: Linux, Docker, AWS, Git, GitHub Actions, Cloudflare; Web &amp; mobile: React, Vue, React Native, HTML, CSS, Tailwind CSS; Robotics &amp; embedded: ROS 2, Arduino, Raspberry Pi, ESP32; Design &amp; fabrication: Figma, CAD, 3D printing, CNC</desc>
+<style>text {font-family: Arial, Helvetica, sans-serif;}</style>
+<g transform="translate(2 2)">
+<rect x="0" y="0" width="596" height="172" rx="18" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+<rect x="20" y="19" width="42" height="42" rx="11" fill="#172D4C"/>
+<g transform="translate(26 25) scale(.94)" fill="none" stroke="#79A5FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="7" rx="10" ry="4"/><path d="M6 7v17c0 2.3 4.5 4 10 4s10-1.7 10-4V7M6 15c0 2.3 4.5 4 10 4s10-1.7 10-4"/></g>
+<text x="76" y="47" font-size="25" font-weight="600" fill="#F0F4FA">Backend &amp; data</text>
+<rect x="20" y="77" width="109" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="101" font-size="22" fill="#C0CBDA">Node.js</text>
+<rect x="138" y="77" width="113" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="151" y="101" font-size="22" fill="#C0CBDA">Express</text>
+<rect x="260" y="77" width="108" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="273" y="101" font-size="22" fill="#C0CBDA">Laravel</text>
+<rect x="377" y="77" width="153" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="390" y="101" font-size="22" fill="#C0CBDA">PostgreSQL</text>
+<rect x="20" y="121" width="103" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="145" font-size="22" fill="#C0CBDA">MySQL</text>
+<rect x="132" y="121" width="99" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="145" y="145" font-size="22" fill="#C0CBDA">SQLite</text>
+</g>
+<g transform="translate(2 190)">
+<rect x="0" y="0" width="596" height="172" rx="18" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+<rect x="20" y="19" width="42" height="42" rx="11" fill="#172D4C"/>
+<g transform="translate(26 25) scale(.94)" fill="none" stroke="#79A5FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m11 8-8 8 8 8m10-16 8 8-8 8M19 5l-6 22"/></g>
+<text x="76" y="47" font-size="25" font-weight="600" fill="#F0F4FA">Languages</text>
+<rect x="20" y="77" width="75" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="101" font-size="22" fill="#C0CBDA">Rust</text>
+<rect x="104" y="77" width="141" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="117" y="101" font-size="22" fill="#C0CBDA">TypeScript</text>
+<rect x="254" y="77" width="137" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="267" y="101" font-size="22" fill="#C0CBDA">JavaScript</text>
+<rect x="400" y="77" width="103" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="413" y="101" font-size="22" fill="#C0CBDA">Python</text>
+<rect x="20" y="121" width="79" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="145" font-size="22" fill="#C0CBDA">C++</text>
+<rect x="108" y="121" width="70" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="121" y="145" font-size="22" fill="#C0CBDA">PHP</text>
+</g>
+<g transform="translate(2 378)">
+<rect x="0" y="0" width="596" height="172" rx="18" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+<rect x="20" y="19" width="42" height="42" rx="11" fill="#172D4C"/>
+<g transform="translate(26 25) scale(.94)" fill="none" stroke="#79A5FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="24" height="10" rx="2.5"/><rect x="4" y="18" width="24" height="10" rx="2.5"/><path d="M9 9h1m-1 14h1m8-14h6m-6 14h6"/></g>
+<text x="76" y="47" font-size="25" font-weight="600" fill="#F0F4FA">Infrastructure</text>
+<rect x="20" y="77" width="86" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="101" font-size="22" fill="#C0CBDA">Linux</text>
+<rect x="115" y="77" width="104" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="128" y="101" font-size="22" fill="#C0CBDA">Docker</text>
+<rect x="228" y="77" width="77" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="241" y="101" font-size="22" fill="#C0CBDA">AWS</text>
+<rect x="314" y="77" width="59" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="327" y="101" font-size="22" fill="#C0CBDA">Git</text>
+<rect x="382" y="77" width="191" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="395" y="101" font-size="22" fill="#C0CBDA">GitHub Actions</text>
+<rect x="20" y="121" width="139" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="145" font-size="22" fill="#C0CBDA">Cloudflare</text>
+</g>
+<g transform="translate(2 566)">
+<rect x="0" y="0" width="596" height="172" rx="18" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+<rect x="20" y="19" width="42" height="42" rx="11" fill="#172D4C"/>
+<g transform="translate(26 25) scale(.94)" fill="none" stroke="#79A5FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="22" height="18" rx="2.5"/><path d="M3 10h22M7 8h1m3 0h1"/><rect x="22" y="14" width="8" height="14" rx="2" fill="#172D4C"/><path d="M25 25h2"/></g>
+<text x="76" y="47" font-size="25" font-weight="600" fill="#F0F4FA">Web &amp; mobile</text>
+<rect x="20" y="77" width="89" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="101" font-size="22" fill="#C0CBDA">React</text>
+<rect x="118" y="77" width="68" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="131" y="101" font-size="22" fill="#C0CBDA">Vue</text>
+<rect x="195" y="77" width="167" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="208" y="101" font-size="22" fill="#C0CBDA">React Native</text>
+<rect x="371" y="77" width="88" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="384" y="101" font-size="22" fill="#C0CBDA">HTML</text>
+<rect x="468" y="77" width="70" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="481" y="101" font-size="22" fill="#C0CBDA">CSS</text>
+<rect x="20" y="121" width="165" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="145" font-size="22" fill="#C0CBDA">Tailwind CSS</text>
+</g>
+<g transform="translate(2 754)">
+<rect x="0" y="0" width="596" height="172" rx="18" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+<rect x="20" y="19" width="42" height="42" rx="11" fill="#172D4C"/>
+<g transform="translate(26 25) scale(.94)" fill="none" stroke="#79A5FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="22" height="17" rx="5"/><path d="M16 10V5M10 17h1m10 0h1m-11 5h10M2 16v6m28-6v6"/><circle cx="16" cy="3.5" r="1.5"/></g>
+<text x="76" y="47" font-size="25" font-weight="600" fill="#F0F4FA">Robotics &amp; embedded</text>
+<rect x="20" y="77" width="95" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="101" font-size="22" fill="#C0CBDA">ROS 2</text>
+<rect x="124" y="77" width="112" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="137" y="101" font-size="22" fill="#C0CBDA">Arduino</text>
+<rect x="245" y="77" width="165" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="258" y="101" font-size="22" fill="#C0CBDA">Raspberry Pi</text>
+<rect x="419" y="77" width="96" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="432" y="101" font-size="22" fill="#C0CBDA">ESP32</text>
+</g>
+<g transform="translate(2 942)">
+<rect x="0" y="0" width="596" height="172" rx="18" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+<rect x="20" y="19" width="42" height="42" rx="11" fill="#172D4C"/>
+<g transform="translate(26 25) scale(.94)" fill="none" stroke="#79A5FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3 28 10v12l-12 7L4 22V10Zm0 0v14m-12-7 12 7 12-7m-12 7v12"/></g>
+<text x="76" y="47" font-size="25" font-weight="600" fill="#F0F4FA">Design &amp; fabrication</text>
+<rect x="20" y="77" width="93" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="33" y="101" font-size="22" fill="#C0CBDA">Figma</text>
+<rect x="122" y="77" width="74" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="135" y="101" font-size="22" fill="#C0CBDA">CAD</text>
+<rect x="205" y="77" width="151" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="218" y="101" font-size="22" fill="#C0CBDA">3D printing</text>
+<rect x="365" y="77" width="74" height="35" rx="7" fill="#151F2B" stroke="#273548"/>
+<text x="378" y="101" font-size="22" fill="#C0CBDA">CNC</text>
+</g>
+</svg>

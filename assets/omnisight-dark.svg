@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 238" width="1200" height="238" role="img" aria-labelledby="title desc">
+  <title id="title">OMNISIGHT</title>
+  <desc id="desc">Conceptual diagram: interfaces communicate with services and robotic systems.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; }
+    .signal { animation: signal 5s linear infinite; } @keyframes signal { to { stroke-dashoffset: -115; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="236" rx="22" fill="#0D1117" stroke="#2B3747" stroke-width="2"/>
+  
+ <defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#202B3B"/></pattern>
+ <clipPath id="diagram"><rect x="512" y="1" width="687" height="237" rx="20"/></clipPath></defs>
+ <g clip-path="url(#diagram)">
+ <rect x="512" y="2" width="686" height="234" fill="#111923"/>
+ <rect x="512" y="2" width="686" height="234" fill="url(#grid)"/>
+ <path d="M675 119H792M925 119H1043" fill="none" stroke="#2B3747" stroke-width="3"/>
+ <path class="signal" d="M675 119H792M925 119H1043" fill="none" stroke="#79A5FF" stroke-width="2.4" stroke-dasharray="10 105" stroke-linecap="round"/>
+ <g fill="#0D1117" stroke="#2B3747" stroke-width="1.5">
+  <rect x="552" y="65" width="124" height="108" rx="12"/>
+  <rect x="791" y="65" width="135" height="108" rx="12"/>
+  <rect x="1042" y="65" width="124" height="108" rx="12"/>
+ </g>
+ <g stroke="#79A5FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="584" y="84" width="60" height="41" rx="4"/><path d="M600 136H628M614 125V136"/>
+  <rect x="831" y="82" width="55" height="16" rx="3"/><rect x="831" y="103" width="55" height="16" rx="3"/><rect x="831" y="124" width="55" height="16" rx="3"/><path d="M839 90H845M839 111H845M839 132H845"/>
+  <rect x="1079" y="99" width="50" height="38" rx="9"/><path d="M1104 99V90M1092 115H1094M1114 115H1116M1093 128H1115"/><circle cx="1104" cy="86" r="4"/>
+ </g>
+ <g text-anchor="middle" font-size="14" font-weight="600" fill="#B4C0D0">
+  <text x="614" y="157">Interfaces</text><text x="858" y="157">Services</text><text x="1104" y="157">Robots</text>
+ </g>
+ <text x="858" y="207" text-anchor="middle" fill="#96A6BB" font-size="14">Conceptual system overview</text>
+ </g>
+ <rect x="47" y="37" width="32" height="3" rx="1.5" fill="#79A5FF"/>
+ <text x="47" y="90" fill="#F0F4FA" font-size="43" font-weight="700" letter-spacing="1">OMNISIGHT</text>
+ <text x="48" y="127" fill="#79A5FF" font-size="23" font-weight="600">Robotics software platform</text>
+ <text x="48" y="166" fill="#B4C0D0" font-size="17">Monitoring · Control · Integration</text>
+ 
+</svg>
